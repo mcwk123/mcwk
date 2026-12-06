@@ -22,6 +22,8 @@ payload:
   - DOMAIN-SUFFIX,ip-api.com            # IP 定位与节点检测 API
   - DOMAIN-SUFFIX,kochava.com           # 归因与数据统计
   - DOMAIN-SUFFIX,mobilefuse.com        # 移动广告平台
+  - DOMAIN-SUFFIX,verve.net             # Verve 广告平台 (原 PubNative)
+  - DOMAIN-SUFFIX,pubnative.net         # Verve 旧域名兜底
 
   # === IP 地址段代理（防 DNS 污染） ===
   # 使用 no-resolve 跳过本地 DNS 解析，避免污染并提升匹配速度
