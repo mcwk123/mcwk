@@ -1,6 +1,6 @@
 # NAME: Ai Rules
-# AUTHOR: https://t.me/ddgksf2021
-# UPDATED: 2025-11-26
+# AUTHOR: https://t.me/mcwk1
+# UPDATED: 2026-12-09
 
 payload:
 # > Ai general rules
@@ -113,3 +113,38 @@ payload:
 # > xAI/Grok
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
+
+# > 补充：模型提供商与推理平台
+  - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,hf.space
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,elevenlabs.io
+  - DOMAIN-SUFFIX,cohere.com
+
+# > 补充：AI 编程与开发者工具
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,trae.ai
+  - DOMAIN-SUFFIX,marscode.com
+  - DOMAIN-SUFFIX,coderabbit.ai
+
+# > 补充：图像/视频生成
+  - DOMAIN-SUFFIX,comfyui.com
+  - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,clipdrop.co
+
+# > 补充：Agent 与自动化平台
+  - DOMAIN-SUFFIX,coze.com
+  - DOMAIN-SUFFIX,cici.com
+  - DOMAIN-SUFFIX,manus.im
+
+# > 补充：Claude 生态细节（可选，优先级低于主 anthropic/claude 规则）
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,modelcontextprotocol.io
+  - DOMAIN-SUFFIX,growthbook.io
