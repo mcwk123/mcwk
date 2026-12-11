@@ -1,34 +1,20 @@
-# > Talkatone 全局代理规则集（CMFA / Mihomo 优化版）
-# 包含节点质量检测、信令、通信及依赖的广告/统计服务
+# NAME: Talkatone Proxy
+# AUTHOR: https://t.me/mcwk1
+# UPDATED: 2026-12-12
+# 只保留必须走代理的域名；可直连的（talkatone.com 主站、广告/统计 SDK、IP 段）不加，
+# 避免广告流量和其他 App 的通用 SDK 域名被带进 TT 固定节点。
+
 payload:
-  # === 核心通信与节点质量检测 ===
-  # XMPP 信令服务器（用于检测节点质量、登录及即时通讯）
-  - DOMAIN-WILDCARD,xmpp*.tktn.be
+  # Talkatone 核心信令/通信（XMPP、relay、登录检测都在这两个后缀下）
+  - DOMAIN-SUFFIX,tktn.at
+  - DOMAIN-SUFFIX,tktn.be
 
-  # === Talkatone 核心服务与功能 ===
-  - DOMAIN-SUFFIX,tktn.at               # Talkatone 核心域名
-  - DOMAIN-SUFFIX,tktn.be               # Talkatone 核心域名
-  - DOMAIN-SUFFIX,vm.talkatone.com      # 语音留言 (Voice Mail) 服务
-  - DOMAIN-SUFFIX,talkatone.com         # 官方主站与 API
-  - DOMAIN-SUFFIX,tenor.com             # GIF 贴图与表情服务
+  # 语音留言（talkatone.com 主站可直连，只代理 vm 子域名）
+  - DOMAIN-SUFFIX,vm.talkatone.com
 
-  # === 第三方广告、分析与 SDK 依赖 ===
-  # （Talkatone 依赖这些服务进行初始化/验证，必须代理）
-  - DOMAIN-SUFFIX,agkn.com              # 广告数据分析
-  - DOMAIN-SUFFIX,cohere.com            # 数据分析服务
-  - DOMAIN-SUFFIX,crashlytics.com       # Google 崩溃日志统计
-  - DOMAIN-SUFFIX,inmobi.com            # 移动广告平台
-  - DOMAIN-SUFFIX,inner-active.mobi     # 移动广告服务
-  - DOMAIN-SUFFIX,ip-api.com            # IP 定位与节点检测 API
-  - DOMAIN-SUFFIX,kochava.com           # 归因与数据统计
-  - DOMAIN-SUFFIX,mobilefuse.com        # 移动广告平台
-  - DOMAIN-SUFFIX,verve.net             # Verve 广告平台 (原 PubNative)
-  - DOMAIN-SUFFIX,pubnative.net         # Verve 旧域名兜底
+  # GIF 贴图服务
+  - DOMAIN-SUFFIX,tenor.com
 
-  # === IP 地址段代理（防 DNS 污染） ===
-  # 使用 no-resolve 跳过本地 DNS 解析，避免污染并提升匹配速度
-  - IP-CIDR,205.164.56.0/24,no-resolve
-  - IP-CIDR,216.172.154.0/24,no-resolve
-  - IP-CIDR,50.117.27.0/24,no-resolve
-  - IP-CIDR,63.251.124.0/24,no-resolve
-  - IP-CIDR,69.46.75.0/24,no-resolve
+  # IP 定位/节点质量检测：必须代理，否则检测到直连 IP 会被判定异常
+  # 只匹配根域名，避免把其他 App 的 ip-api 子域名流量一起带走
+  - DOMAIN,ip-api.com
