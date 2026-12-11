@@ -1,6 +1,6 @@
 # NAME: Ai Rules
 # AUTHOR: https://t.me/mcwk1
-# UPDATED: 2026-12-09
+# UPDATED: 2026-12-12
 
 payload:
 # > Ai general rules
@@ -65,6 +65,17 @@ payload:
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,fbcdn.net
   - DOMAIN-SUFFIX,ecto1.ai
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,messenger.com
+  - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,facebook.net
+  - DOMAIN-SUFFIX,fbsbx.com
+  - DOMAIN-SUFFIX,tfbnw.net
+  - DOMAIN-SUFFIX,fb.com
 
 # > Microsoft Copilot
   - DOMAIN,api.msn.com
