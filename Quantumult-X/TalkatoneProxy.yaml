@@ -1,7 +1,7 @@
 # NAME: Talkatone Proxy
 # AUTHOR: https://t.me/mcwk1
 # UPDATED: 2026-12-12
-# 只保留必须走代理的域名；可直连的（talkatone.com 主站、广告/统计 SDK、IP 段）不加，
+# 只保留必须走代理的域名；可直连的（talkatone.com 主站、广告/统计 SDK）不加，
 # 避免广告流量和其他 App 的通用 SDK 域名被带进 TT 固定节点。
 
 payload:
