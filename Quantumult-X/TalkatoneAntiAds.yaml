@@ -1,5 +1,26 @@
-# > Talkatone 去广告规则
+# NAME: Talkatone AntiAds
+# AUTHOR: https://t.me/mcwk1
+# UPDATED: 2026-12-12
+# Talkatone 去广告规则集（源自 LOWERTOP/Shadowrocket-First，转换为 Mihomo/CMFA classical payload 格式），策略建议 REJECT
+
 payload:
+  - DOMAIN-SUFFIX,blueduckredapple.com
+  - DOMAIN-SUFFIX,lazybumblebee.com
+  - DOMAIN-SUFFIX,appgrowth.com
+  - DOMAIN-SUFFIX,everestop.io
+  - DOMAIN-SUFFIX,bidmachine.io
+  - DOMAIN-SUFFIX,ampaeservices.com
+  - DOMAIN-SUFFIX,thecatmachine.com
+  - DOMAIN-SUFFIX,eqt-gc.rendering.sharethrough.com
+  - DOMAIN-SUFFIX,sdkc.vervegroupinc.net
+  - DOMAIN-SUFFIX,api.nextgen.verve.net
+  - DOMAIN-SUFFIX,smartadserver.com
+  - DOMAIN-SUFFIX,tk0x1.com
+  - DOMAIN-SUFFIX,bidswitch.net
+  - DOMAIN-SUFFIX,iteleserve.com
+  - DOMAIN-SUFFIX,serveteck.com
+  - DOMAIN-WILDCARD,lb-iad-*.tktn.be
+  - DOMAIN-SUFFIX,adrta.com
   - DOMAIN-SUFFIX,creatives.smadex.com
   - DOMAIN-SUFFIX,static-content-1.smadex.com
   - DOMAIN-SUFFIX,imp-lb-us2.jampp.com
@@ -13,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,ads.pubmatic.com
   - DOMAIN-SUFFIX,adsappier.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
-  - DOMAIN-SUFFIX,app-analytics-services.com
   - DOMAIN-SUFFIX,appier.net
   - DOMAIN-SUFFIX,appiersig.com
   - DOMAIN-SUFFIX,au.w.inmobi.com
