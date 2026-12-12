@@ -3,6 +3,9 @@
 # UPDATED: 2026-12-12
 # 只保留必须走代理的域名；可直连的（talkatone.com 主站、广告/统计 SDK）不加，
 # 避免广告流量和其他 App 的通用 SDK 域名被带进 TT 固定节点。
+# 注意：hcaptcha 和 checkip.amazonaws.com 不要加进来——它们是验证 IP 质量的，
+# 走美国 TT 节点（IP 较脏）会导致登录验证一直失败（2026-12-12 实测）；
+# 让它们走全球加速/台湾家宽反而能登。
 
 payload:
   # Talkatone 核心信令/通信（XMPP、relay、登录检测都在这两个后缀下）
@@ -21,12 +24,6 @@ payload:
 
   # 配置拉取（日志实测 cfg 子域名会掉进全球加速走香港，与信令的美国出口不一致）
   - DOMAIN,cfg.talkatone.com
-
-  # 登录人机验证（与信令同出口，避免验证码 IP 与账号 IP 地区不一致）
-  - DOMAIN-SUFFIX,hcaptcha.com
-
-  # 出口 IP 检测（日志实测会命中 AI 规则的 amazonaws 后缀走台湾，必须抢回 TT 节点）
-  - DOMAIN,checkip.amazonaws.com
 
   # XMPP/中继裸 IP 段（无域名，日志实测 205.164.56.29:5222、23.235.228.141:5222 掉进漏网之鱼走香港）
   - IP-CIDR,205.164.56.0/24,no-resolve
