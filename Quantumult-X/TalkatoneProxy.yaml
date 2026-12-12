@@ -28,9 +28,10 @@ payload:
   # 出口 IP 检测（日志实测会命中 AI 规则的 amazonaws 后缀走台湾，必须抢回 TT 节点）
   - DOMAIN,checkip.amazonaws.com
 
-  # XMPP/中继裸 IP 段（无域名，日志实测 205.164.56.29:5222 掉进漏网之鱼走香港）
+  # XMPP/中继裸 IP 段（无域名，日志实测 205.164.56.29:5222、23.235.228.141:5222 掉进漏网之鱼走香港）
   - IP-CIDR,205.164.56.0/24,no-resolve
   - IP-CIDR,216.172.154.0/24,no-resolve
   - IP-CIDR,50.117.27.0/24,no-resolve
   - IP-CIDR,63.251.124.0/24,no-resolve
   - IP-CIDR,69.46.75.0/24,no-resolve
+  - IP-CIDR,23.235.228.0/24,no-resolve
