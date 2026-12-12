@@ -1,34 +1,26 @@
 # NAME: Talkatone Proxy
 # AUTHOR: https://t.me/mcwk1
 # UPDATED: 2026-12-12
-# 只保留必须走代理的域名；可直连的（talkatone.com 主站、广告/统计 SDK）不加，
-# 避免广告流量和其他 App 的通用 SDK 域名被带进 TT 固定节点。
-# 注意：hcaptcha 和 checkip.amazonaws.com 不要加进来——它们是验证 IP 质量的，
-# 走美国 TT 节点（IP 较脏）会导致登录验证一直失败（2026-12-12 实测）；
-# 让它们走全球加速/台湾家宽反而能登。
+# Talkatone 全局代理规则集（源自 LOWERTOP/Shadowrocket-First，转换为 Mihomo/CMFA classical payload 格式），策略建议 PROXY
+# 代理 Talkatone 全部已知地址，对节点质量要求高，谨慎使用
 
 payload:
-  # Talkatone 核心信令/通信（XMPP、relay、登录检测都在这两个后缀下）
+  - DOMAIN-WILDCARD,xmpp*.tktn.be
   - DOMAIN-SUFFIX,tktn.at
   - DOMAIN-SUFFIX,tktn.be
-
-  # 语音留言（talkatone.com 主站可直连，只代理 vm 子域名）
   - DOMAIN-SUFFIX,vm.talkatone.com
-
-  # GIF 贴图服务
   - DOMAIN-SUFFIX,tenor.com
-
-  # IP 定位/节点质量检测：必须代理，否则检测到直连 IP 会被判定异常
-  # 只匹配根域名，避免把其他 App 的 ip-api 子域名流量一起带走
-  - DOMAIN,ip-api.com
-
-  # 配置拉取（日志实测 cfg 子域名会掉进全球加速走香港，与信令的美国出口不一致）
-  - DOMAIN,cfg.talkatone.com
-
-  # XMPP/中继裸 IP 段（无域名，日志实测 205.164.56.29:5222、23.235.228.141:5222 掉进漏网之鱼走香港）
+  - DOMAIN-SUFFIX,agkn.com
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,crashlytics.com
+  - DOMAIN-SUFFIX,inmobi.com
+  - DOMAIN-SUFFIX,inner-active.mobi
+  - DOMAIN-SUFFIX,ip-api.com
+  - DOMAIN-SUFFIX,kochava.com
+  - DOMAIN-SUFFIX,mobilefuse.com
+  - DOMAIN-SUFFIX,talkatone.com
   - IP-CIDR,205.164.56.0/24,no-resolve
   - IP-CIDR,216.172.154.0/24,no-resolve
   - IP-CIDR,50.117.27.0/24,no-resolve
   - IP-CIDR,63.251.124.0/24,no-resolve
   - IP-CIDR,69.46.75.0/24,no-resolve
-  - IP-CIDR,23.235.228.0/24,no-resolve
