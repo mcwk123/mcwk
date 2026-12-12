@@ -17,6 +17,8 @@ payload:
   - IP-CIDR,50.117.27.0/24,no-resolve
   - IP-CIDR,63.251.124.0/24,no-resolve
   - IP-CIDR,69.46.75.0/24,no-resolve
+  # 配置拉取（实测可直连）
+  - DOMAIN,cfg.talkatone.com
   # XMPP 裸 IP 段（2026-12-12 日志实测，与其他 XMPP 段一样可直连）
   - IP-CIDR,23.235.228.0/24,no-resolve
   # XMPP 裸 IP 段（2026-12-12 日志新发现 72.18.158.122:5222）
