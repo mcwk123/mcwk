@@ -1,6 +1,6 @@
 # NAME: Ai Rules
 # AUTHOR: https://t.me/mcwk1
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-14
 
 payload:
 # > Ai general rules
@@ -9,7 +9,6 @@ payload:
   - DOMAIN,static.cloudflareinsights.com
   - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,auth0.com
-  - DOMAIN-SUFFIX,cloudflare.com
   - DOMAIN-SUFFIX,arkoselabs.com
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN-SUFFIX,featuregates.org
@@ -18,7 +17,6 @@ payload:
   - DOMAIN-SUFFIX,intercomcdn.com
   - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,amazonaws.com
   - DOMAIN-SUFFIX,wp.com
   - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,stripe.com
@@ -49,13 +47,13 @@ payload:
   - DOMAIN-SUFFIX,colab.google.com
   - DOMAIN-SUFFIX,colab.research.google.com
   - DOMAIN-SUFFIX,developerprofiles.google.com
-  - DOMAIN-SUFFIX,googleusercontent.com
-  - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,labs.google
-  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+  - DOMAIN,oauth2.googleapis.com
 
 # > JetBrains AI
   - DOMAIN-SUFFIX,grazie.ai
@@ -117,6 +115,7 @@ payload:
   - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,edgeservices.bing.com
   - DOMAIN-SUFFIX,copilot.com
+  - DOMAIN,copilot.cloud.microsoft
 
 # > Midjourney
   - DOMAIN-SUFFIX,midjourney.com
@@ -131,7 +130,6 @@ payload:
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,azureedge.net
   - DOMAIN-SUFFIX,imgix.net
   - DOMAIN-SUFFIX,sora.com
 
@@ -148,12 +146,15 @@ payload:
 # > xAI/Grok
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,grokusercontent.com
 
 # > 补充：模型提供商与推理平台
   - DOMAIN-SUFFIX,mistral.ai
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
+  - DOMAIN,cdn-lfs.hf.co
   - DOMAIN-SUFFIX,openrouter.ai
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,cerebras.ai
@@ -196,3 +197,5 @@ payload:
   - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,modelcontextprotocol.io
   - DOMAIN-SUFFIX,growthbook.io
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-SUFFIX,claudemcpcontent.com
