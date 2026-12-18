@@ -1,5 +1,5 @@
 # NAME: Talkatone ProxyOnly
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-19
 # Talkatone 仅代理规则集（源自 LOWERTOP/Shadowrocket-First，转换为 Mihomo/CMFA classical payload 格式），策略建议 PROXY，需搭配 TalkatoneDirect 使用且本集优先级更高
 
 payload:
@@ -8,3 +8,5 @@ payload:
   - DOMAIN-SUFFIX,tktn.be
   - DOMAIN-SUFFIX,vm.talkatone.com
   - DOMAIN-SUFFIX,tenor.com
+  # 配置拉取（2026-12-19 自 TalkatoneDirect 移入代理测试）
+  - DOMAIN,cfg.talkatone.com
