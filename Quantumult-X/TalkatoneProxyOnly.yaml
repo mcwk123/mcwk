@@ -10,3 +10,12 @@ payload:
   - DOMAIN-SUFFIX,tenor.com
   # 配置拉取（2026-12-19 自 TalkatoneDirect 移入代理测试）
   - DOMAIN,cfg.talkatone.com
+  # XMPP 裸 IP 段（2026-12-19 日志实测直连反复重连，自 TalkatoneDirect 移入代理；23.19.73.0/24 为同日日志新发现）
+  - IP-CIDR,205.164.56.0/24,no-resolve
+  - IP-CIDR,216.172.154.0/24,no-resolve
+  - IP-CIDR,50.117.27.0/24,no-resolve
+  - IP-CIDR,63.251.124.0/24,no-resolve
+  - IP-CIDR,69.46.75.0/24,no-resolve
+  - IP-CIDR,23.235.228.0/24,no-resolve
+  - IP-CIDR,72.18.158.0/24,no-resolve
+  - IP-CIDR,23.19.73.0/24,no-resolve
