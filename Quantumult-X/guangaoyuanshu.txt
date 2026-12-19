@@ -23,3 +23,10 @@ jm-comic2.club##.speed_btn.btn-primary.btn.center.visible-sm.visible-xs
 18comic.vip###a35c7-1_4_RotateIt
 18comic.vip##.a35c7-1_4_sticky2 > .a35c7-1_4
 ||18comic.vip/templates/frontend/airav/img/app_link3.png?v=3$image
+18comic.vip##[class*="_sticky2"]
+18comic.vip##[data-group="sticky2"]
+18comic.vip##[data-group^="all_bottom"]
+jm-comic2.club##[class*="_sticky2"]
+jm-comic2.club##[data-group="sticky2"]
+jm-comic2.club##[data-group^="all_bottom"]
+||lanmao666.top^
