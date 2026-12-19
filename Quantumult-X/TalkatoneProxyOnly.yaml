@@ -19,3 +19,6 @@ payload:
   - IP-CIDR,23.235.228.0/24,no-resolve
   - IP-CIDR,72.18.158.0/24,no-resolve
   - IP-CIDR,23.19.73.0/24,no-resolve
+  # 主 API 与 IP 归属校验（2026-12-19 自 TalkatoneDirect 移入代理：support2.talkatone.com 直连被掐断，ip-api 直连暴露国内 IP）
+  - DOMAIN-SUFFIX,talkatone.com
+  - DOMAIN-SUFFIX,ip-api.com
